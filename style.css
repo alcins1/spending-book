@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #14211d;
+  background: #f3f6f4;
+}
+
+h1 {
+  color: #0b6e4f;
+}
+
+.muted {
+  color: #5b6b64;
+  font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  background: white;
+  border: 1px solid #d5dfda;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.columns {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 700px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #b9c8c1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0b6e4f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084f39;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ffb300;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spending Book</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="row">
+      <h1>Spending Book</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About me</a>
+      </nav>
+    </header>
+
+    <main class="columns">
+      <section class="card">
+        <h2>Add an expense</h2>
+        <form id="expense-form">
+          <p>
+            <label for="title">What did you buy?</label><br>
+            <input id="title" name="title" type="text" required maxlength="60">
+          </p>
+          <p>
+            <label for="amount">How much? ($)</label><br>
+            <input id="amount" name="amount" type="number" required min="1" step="1">
+          </p>
+          <p>
+            <label for="category">Type</label><br>
+            <select id="category" name="category">
+              <option value="food">Food</option>
+              <option value="travel">Travel</option>
+              <option value="bills">Bills</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Today</h2>
+        <ul id="list" class="list">
+  <li class="row"><span>Taxi</span><strong>$25</strong></li>
+  <li class="row"><span>Lunch</span><strong>$15</strong></li>
+</ul>
+        <p class="row"><span>Total</span><strong>$<span id="total">40</span></strong></p>
+<button id="clear" type="button">Clear all</button>
+<p id="message" class="muted" role="status"></p>
+      </section>
+    </main>
+
+    <p id="tip" class="muted">Loading a tip...</p>
+
+    <footer>
+      <p class="muted">Made by me, in week 2.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
